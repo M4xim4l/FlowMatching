@@ -1,0 +1,29 @@
+[tool.ruff]
+# Set target Python version (e.g., matching your project's minimum version)
+target-version = "py311" 
+line-length = 88
+
+[tool.ruff.lint]
+# Extend the default selection (E4, E7, E9, F) with other popular linting rule groups.
+extend-select = [
+    # Flake8-Bugbear: catches common Python non-idiomatic uses and potential bugs.
+    "B",
+    # Isort: handles import sorting (replaces the isort tool).
+    "I",
+    # PyUpgrade: automatically suggests syntax upgrades for newer Python versions.
+    "UP",
+    # Pydocstyle: checks docstring conventions (e.g., "D" for numpy-style docstrings).
+    # You might start without this or only add it if you are writing docstrings.
+    # "D", 
+]
+
+# A few common rules to ignore, e.g., if they conflict with your style or other tools
+ignore = [
+    "E501",  # Line too long (Ruff formatter handles this, but linter might warn before format)
+]
+
+[tool.ruff.format]
+# The format section controls the Black-compatible formatter.
+# Defaults are usually fine, but you can explicitly set options:
+quote-style = "double"
+indent-style = "space"

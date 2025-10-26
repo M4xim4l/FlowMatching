@@ -1,0 +1,78 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+*.egg
+.installed.cfg
+*.whl
+
+# PyInstaller / cx_Freeze
+# These folders often contain temporary files or build artifacts
+# that shouldn't be committed.
+# Exclude the project name.spec file, as it is often useful
+# when using pyinstaller.
+#
+# *.spec
+#
+# The temporary folder used by PyInstaller during the build process
+#
+_MEI*/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-file.txt
+
+# Unit test / coverage reports
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+htmlcov/
+.nox/
+
+# Editors and IDEs
+# General
+.DS_Store
+.Trashes
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# Pycharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Environment artifacts
+venv/
+env/
+.venv/
+.env
+
+# Jupyter Notebook related
+.ipynb_checkpoints
+
+# Sphinx documentation
+docs/_build/
+
+# Testing framework files
+*.pytest_cache/
+
+# Runtime files
+*.log
+*.sqlite3
